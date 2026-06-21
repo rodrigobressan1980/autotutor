@@ -1,8 +1,8 @@
-# 🎓 TUTORIA - Seu Agente Tutor Inteligente
+# 🎓 AUTOTUTOR - Seu Agente Tutor Inteligente
 
 Olá! Este é o código-fonte do **TUTORIA**, um aplicativo incrível que usa Inteligência Artificial para te ensinar qualquer coisa! 🚀
 
-## 🌟 O que o TUTORIA faz?
+## 🌟 O que o AUTOTUTOR faz?
 - **Cria aulas personalizadas:** Você diz o que quer aprender e a IA monta um tutorial passo a passo.
 - **Busca imagens e vídeos:** Ele encontra fotos e vídeos no YouTube automaticamente para te ajudar.
 - **Funciona sem internet:** Você pode salvar suas aulas favoritas para estudar até no meio do mato! 🌿
